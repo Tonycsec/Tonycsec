@@ -106,6 +106,7 @@ A hands-on security monitoring lab simulating an enterprise environment, focused
 ## Certifications & Training
 
 - Professional Certificate Module: Security on Computer Systems (MF0486_3) - Completed
+- Cisco Junior Cybersecurity Analyst Career Path - Ongoing
 - Professional Certificate Module: Information Security Auditing (MF0487_3) - Upcoming
 - CompTIA Security+ - Planned
 
