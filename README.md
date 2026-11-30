@@ -54,6 +54,7 @@ This experience provided me with a strong foundation in enterprise IT operations
 - Nmap
 - Wireshark
 - Metasploit Framework
+- Splunk
 
 ### 🧪 Virtualization & Labs
 - Oracle Virtual Box
