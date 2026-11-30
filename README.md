@@ -59,6 +59,7 @@ This experience provided me with a strong foundation in enterprise IT operations
 - Oracle Virtual Box
 - Isolated Cybersecurity Laboratory Enviroments
 - Metasploitable 2
+- Kubernetes
 
 ### 🤝 Collaboration & Documentation
 - ServiceNow
@@ -106,6 +107,7 @@ A hands-on security monitoring lab simulating an enterprise environment, focused
 ## Certifications & Training
 
 - Professional Certificate Module: Security on Computer Systems (MF0486_3) - Completed
+- Cloud Computing, Edge Computing & Advanced Computing (IFCD0039) - Completed
 - Cisco Junior Cybersecurity Analyst Career Path - Ongoing
 - Professional Certificate Module: Information Security Auditing (MF0487_3) - Upcoming
 - CompTIA Security+ - Planned
